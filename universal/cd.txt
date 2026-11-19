@@ -1,0 +1,3 @@
+cd stands for Change Directory.
+It is a command used in Git Bash or the terminal to move from one folder (directory) to another.
+It helps you navigate to the folder where your Git project is store.

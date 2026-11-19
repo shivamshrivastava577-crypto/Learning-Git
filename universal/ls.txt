@@ -1,0 +1,1 @@
+It is a terminal command used in Git Bash to display all files and folders present in the current directory.

@@ -1,0 +1,2 @@
+git add is a Git command used to add new or modified files to the Staging Area before committing them to the Git repository.
+It tells Git which changes you want to include in your next commit.

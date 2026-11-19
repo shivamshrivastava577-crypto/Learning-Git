@@ -1,0 +1,1 @@
+Git command used to check the current status of files in a Git repository. It shows which files are modified, newly created, deleted, staged, or not tracked by Git. It helps developers understand which changes are ready to commit and which changes still need to be added to the staging area.

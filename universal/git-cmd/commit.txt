@@ -1,0 +1,1 @@
+git commit is a Git command used to save the staged changes permanently in the local Git repository. It creates a snapshot of the project at a particular point in time. Each commit contains a unique ID and a message describing the changes made. Commit helps developers track project history, understand modifications, and return to previous versions when needed.
